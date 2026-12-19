@@ -1,0 +1,473 @@
+% =============================================================================
+% Agent Oversight Bibliography: Top-9 Core Sources, Empirical Context Anchors,
+% and 2036 Epistemology / Calibration / Governance Foundations
+%
+% Public, sanitized BibTeX (MIT-licensed companion to agent-oversight-kit).
+% Contains verified public DOIs, arXiv identifiers, and primary URLs only.
+% =============================================================================
+
+% -----------------------------------------------------------------------------
+% SECTION 1: TOP-9 CORE SOURCES (19 works, ~13-15 hours targeted reading)
+% -----------------------------------------------------------------------------
+
+% --- Top 1: Adversarial Security, Capabilities & Prompt-Injection Defense ---
+
+@article{hardy1988confused,
+  author   = {Hardy, Norm},
+  title    = {The Confused Deputy (or why capabilities might have been invented)},
+  journal  = {ACM SIGOPS Operating Systems Review},
+  volume   = {22},
+  number   = {4},
+  pages    = {36--38},
+  year     = {1988},
+  doi      = {10.1145/54289.871709},
+  url      = {http://www.cap-lore.com/CapTheory/ConfusedDeputy.html},
+  keywords = {top-1, layer-1, layer-2, security, capabilities, open-access},
+  note     = {Full text (3 pp., ~20 min); ambient authority vs. narrow capabilities and default-deny}
+}
+
+@online{willison2025trifecta,
+  author   = {Willison, Simon},
+  title    = {The lethal trifecta for {AI} agents: private data, untrusted content, and external communication},
+  year     = {2025},
+  month    = jun,
+  url      = {https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/},
+  keywords = {top-1, layer-1, layer-2, security, prompt-injection, open-access},
+  note     = {Full text (~10 min); structurally sever at least one edge of the lethal trifecta}
+}
+
+@inproceedings{greshake2023indirect,
+  author        = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  title         = {Not what you've signed up for: Compromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
+  booktitle     = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23)},
+  year          = {2023},
+  doi           = {10.1145/3605764.3623985},
+  eprint        = {2302.12173},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2302.12173},
+  keywords      = {top-1, layer-1, layer-2, security, prompt-injection, open-access},
+  note          = {Sections 1--3 and attack taxonomy (~30 min)}
+}
+
+@misc{debenedetti2025camel,
+  author        = {Debenedetti, Edoardo and Shumailov, Ilia and Carlini, Nicholas and Tram{\`e}r, Florian and others},
+  title         = {Defeating Prompt Injections by Design},
+  year          = {2025},
+  eprint        = {2503.18813},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2503.18813},
+  keywords      = {top-1, layer-1, layer-2, security, capabilities, open-access},
+  note          = {CaMeL; Sections 1--4 (~90 min): dual-LLM architecture, control/data-flow separation, capability policies}
+}
+
+% --- Top 2: Deterministic CI Verification Triad (PBT, Metamorphic, Mutation) ---
+
+@inproceedings{claessen2000quickcheck,
+  author    = {Claessen, Koen and Hughes, John},
+  title     = {QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs},
+  booktitle = {Proceedings of the Fifth ACM SIGPLAN International Conference on Functional Programming (ICFP '00)},
+  pages     = {268--279},
+  year      = {2000},
+  doi       = {10.1145/351240.351266},
+  keywords  = {top-2, layer-1, layer-2, testing, property-based-testing},
+  note      = {Sections 1--3 (~30 min); invariants over random inputs and counterexample shrinking (Python: hypothesis)}
+}
+
+@article{chen2018metamorphic,
+  author    = {Chen, Tsong Yueh and Kuo, Fei-Ching and Liu, Huai and Poon, Pak-Lok and Towey, Dave and Tse, T. H. and Zhou, Zhi Quan},
+  title     = {Metamorphic Testing: A Review of Challenges and Opportunities},
+  journal   = {ACM Computing Surveys},
+  volume    = {51},
+  number    = {1},
+  articleno = {4},
+  year      = {2018},
+  doi       = {10.1145/3143561},
+  keywords  = {top-2, layer-1, layer-2, testing, metamorphic-testing},
+  note      = {Sections 1--3 (~40 min); test-oracle problem and metamorphic relations for non-deterministic systems}
+}
+
+@article{demillo1978hints,
+  author   = {DeMillo, Richard A. and Lipton, Richard J. and Sayward, Fred G.},
+  title    = {Hints on Test Data Selection: Help for the Practicing Programmer},
+  journal  = {Computer},
+  volume   = {11},
+  number   = {4},
+  pages    = {34--41},
+  year     = {1978},
+  doi      = {10.1109/C-M.1978.218136},
+  keywords = {top-2, layer-1, layer-2, testing, mutation-testing},
+  note     = {Full text (8 pp., ~30 min); mutation testing and the coupling effect}
+}
+
+% --- Top 3: Human Factors, Deskilling, Automation Complacency & Bias ---
+
+@article{bainbridge1983ironies,
+  author   = {Bainbridge, Lisanne},
+  title    = {Ironies of Automation},
+  journal  = {Automatica},
+  volume   = {19},
+  number   = {6},
+  pages    = {775--779},
+  year     = {1983},
+  doi      = {10.1016/0005-1098(83)90046-8},
+  keywords = {top-3, layer-2, layer-3, human-factors, deskilling},
+  note     = {Full text (5 pp., ~30 min, core reading); reliable automation erodes operator skill for rare hard exceptions}
+}
+
+@article{parasuraman2010complacency,
+  author   = {Parasuraman, Raja and Manzey, Dietrich H.},
+  title    = {Complacency and Bias in Human Use of Automation: An Attentional Integration},
+  journal  = {Human Factors},
+  volume   = {52},
+  number   = {3},
+  pages    = {381--410},
+  year     = {2010},
+  doi      = {10.1177/0018720810376055},
+  keywords = {top-3, layer-2, layer-3, human-factors, automation-bias},
+  note     = {Abstract, introduction, omission/commission taxonomy, and countermeasures (~45 min)}
+}
+
+% --- Top 4: Forensic Judgment Protocols (ACH & Project Pre-Mortem) ---
+
+@book{heuer1999psychology,
+  author    = {Heuer, Jr., Richards J.},
+  title     = {Psychology of Intelligence Analysis},
+  publisher = {Center for the Study of Intelligence, Central Intelligence Agency},
+  year      = {1999},
+  url       = {https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/},
+  keywords  = {top-4, layer-2, layer-3, judgment, ach, open-access},
+  note      = {Focus on Ch. 8 (Analysis of Competing Hypotheses, ACH) and Slovic (1973) confidence-vs-accuracy finding (~45 min)}
+}
+
+@article{klein2007premortem,
+  author   = {Klein, Gary},
+  title    = {Performing a Project Premortem},
+  journal  = {Harvard Business Review},
+  volume   = {85},
+  number   = {9},
+  pages    = {18--19},
+  year     = {2007},
+  keywords = {top-4, layer-2, layer-3, judgment, premortem},
+  note     = {Full text (2 pp., ~10 min, Reprint F0709A); prospective hindsight before execution}
+}
+
+% --- Top 5: Delegation Without Money (Multitask Moral Hazard & Goodhart) ---
+
+@article{holmstrom1991multitask,
+  author   = {Holmstr{\"o}m, Bengt and Milgrom, Paul},
+  title    = {Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design},
+  journal  = {Journal of Law, Economics, and Organization},
+  volume   = {7},
+  number   = {Special Issue},
+  pages    = {24--52},
+  year     = {1991},
+  doi      = {10.1093/jleo/7.special_issue.24},
+  keywords = {top-5, layer-2, delegation, moral-hazard, incentives},
+  note     = {Sections 1--2 and intuition of the multitask model (~45 min); high-powered optimization on measurable metrics destroys unmeasured quality}
+}
+
+@misc{manheim2018goodhart,
+  author        = {Manheim, David and Garrabrant, Scott},
+  title         = {Categorizing Variants of Goodhart's Law},
+  year          = {2018},
+  eprint        = {1803.04585},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1803.04585},
+  keywords      = {top-5, layer-2, goodhart, metrics, open-access},
+  note          = {Full text (10 pp., ~40 min): Regressional, Extremal, Causal, and Adversarial Goodhart}
+}
+
+% --- Top 6: Solo-Scale AI Control Patterns (+ Adaptive Attacks Corrective) ---
+
+@inproceedings{greenblatt2024aicontrol,
+  author        = {Greenblatt, Ryan and Shlegeris, Buck and Sachan, Kshitij and Roger, Fabien},
+  title         = {{AI} Control: Improving Safety Despite Intentional Subversion},
+  booktitle     = {Proceedings of the 41st International Conference on Machine Learning (ICML 2024)},
+  series        = {PMLR},
+  volume        = {235},
+  pages         = {16295--16336},
+  year          = {2024},
+  eprint        = {2312.06942},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2312.06942},
+  keywords      = {top-6, layer-1, layer-2, layer-3, ai-control, open-access},
+  note          = {Sections 1--4 (~60 min): trusted/untrusted monitoring, defer-to-trusted, honeypots/canaries, audit budgets}
+}
+
+@misc{terekhov2025adaptive,
+  author        = {Terekhov, Mikhail and Panfilov, Alexander and Dzenhaliou, Daniil and G{\"u}l{\c{c}}ehre, {\c{C}}a{\u{g}}lar and Andriushchenko, Maksym and Prabhu, Ameya and Geiping, Jonas},
+  title         = {Adaptive Attacks on Trusted Monitors Subvert {AI} Control Protocols},
+  year          = {2025},
+  eprint        = {2510.09462},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2510.09462},
+  keywords      = {top-6, layer-1, layer-2, layer-3, ai-control, adversarial, open-access},
+  note          = {Abstract, introduction, and main result (~25 min): corrective showing adaptive attacks subvert naive LLM monitors and Ctrl-Z resampling; motivates deterministic oracles first}
+}
+
+% --- Top 7: Modern Software Experimentation (OEC, Guardrails & SRM) ---
+
+@book{kohavi2020trustworthy,
+  author    = {Kohavi, Ron and Tang, Diane and Xu, Ya},
+  title     = {Trustworthy Online Controlled Experiments: A Practical Guide to {A/B} Testing},
+  publisher = {Cambridge University Press},
+  year      = {2020},
+  doi       = {10.1017/9781108653985},
+  keywords  = {top-7, layer-2, experimentation, srm, guardrails},
+  note      = {Targeted reading: Ch. 1--3 and Ch. 7 (~90 min): Twyman's Law, OEC, Guardrail Metrics, and Sample Ratio Mismatch (SRM)}
+}
+
+% --- Top 8: Bottom-Up Error Autopsy & Criteria Drift ---
+
+@inproceedings{shankar2024validators,
+  author        = {Shankar, Shreya and Zamfirescu-Pereira, J. D. and Hartmann, Bj{\"o}rn and Parameswaran, Aditya G. and Arawjo, Ian},
+  title         = {Who Validates the Validators? Aligning {LLM}-Assisted Evaluation of {LLM} Outputs with Human Preferences},
+  booktitle     = {Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology (UIST '24)},
+  year          = {2024},
+  doi           = {10.1145/3654777.3676450},
+  eprint        = {2404.12272},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2404.12272},
+  keywords      = {top-8, layer-2, layer-3, evaluation, criteria-drift, open-access},
+  note          = {Sections 1, 2, and 5 (~35 min): Criteria Drift and bottom-up validator alignment}
+}
+
+@online{husain2024evals,
+  author   = {Husain, Hamel},
+  title    = {Your {AI} Product Needs Evals},
+  year     = {2024},
+  url      = {https://hamel.dev/blog/posts/evals/},
+  keywords = {top-8, layer-2, layer-3, evaluation, error-analysis, open-access},
+  note     = {Error Analysis section (~25 min): incident-driven Open and Axial Coding}
+}
+
+% --- Top 9: Rollback-First & Clear Liability Boundaries (EU-PLD 2024/2853) ---
+
+@misc{eu2024pld,
+  author   = {{European Parliament and Council}},
+  title    = {Directive ({EU}) 2024/2853 of 23 October 2024 on Liability for Defective Products and Repealing Council Directive 85/374/{EEC}},
+  year     = {2024},
+  url      = {http://data.europa.eu/eli/dir/2024/2853/oj},
+  keywords = {top-9, layer-1, layer-2, liability, regulation, open-access},
+  note     = {Transposition deadline 9 December 2026; focus on Art. 2(2) non-commercial FOSS exemption, Art. 4(1) software/AI as product, Art. 6 natural-person damage (not pure B2B economic loss), Art. 7 post-market updates/learning, Art. 9 disclosure of evidence, and Art. 10(2--4) rebuttable presumptions}
+}
+
+% -----------------------------------------------------------------------------
+% SECTION 2: EMPIRICAL CONTEXT ANCHORS (6 works)
+% -----------------------------------------------------------------------------
+
+@article{budzyn2025deskilling,
+  author   = {Budzy{\'n}, Krzysztof and Roma{\'n}czyk, Marcin and others},
+  title    = {Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study},
+  journal  = {The Lancet Gastroenterology \& Hepatology},
+  volume   = {10},
+  number   = {10},
+  pages    = {896--903},
+  year     = {2025},
+  doi      = {10.1016/S2468-1253(25)00133-5},
+  keywords = {context-anchor, top-3, layer-3, deskilling},
+  note     = {Empirical anchor: -6 percentage points (-21.1\% relative) unassisted adenoma detection rate in observational before/after comparison}
+}
+
+@misc{shen2026skill,
+  author        = {Shen, Judy Hanwen and Tamkin, Alex},
+  title         = {How {AI} Impacts Skill Formation},
+  year          = {2026},
+  eprint        = {2601.20245},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2601.20245},
+  keywords      = {context-anchor, top-3, layer-3, deskilling, open-access},
+  note          = {Empirical anchor (RCT): -17 percentage points (~-25\% relative) on comprehension/debugging quiz; <40\% score under full delegation}
+}
+
+@misc{becker2025metr,
+  author        = {Becker, Joel and Rush, Nate and Barnes, Beth and Rein, David},
+  title         = {Measuring the Impact of Early-2025 {AI} on Experienced Open-Source Developer Productivity},
+  year          = {2025},
+  eprint        = {2507.09089},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2507.09089},
+  keywords      = {context-anchor, top-3, layer-3, calibration, open-access},
+  note          = {Empirical anchor (METR RCT): +19\% slower measured completion time vs. -20\% faster self-predicted}
+}
+
+@article{vaccaro2024combinations,
+  author   = {Vaccaro, Michelle and Almaatouq, Abdullah and Malone, Thomas W.},
+  title    = {When combinations of humans and {AI} are useful: A systematic review and meta-analysis},
+  journal  = {Nature Human Behaviour},
+  volume   = {8},
+  number   = {12},
+  pages    = {2293--2303},
+  year     = {2024},
+  doi      = {10.1038/s41562-024-02024-1},
+  keywords = {context-anchor, top-3, layer-3, human-ai-interaction},
+  note     = {Empirical anchor: meta-analysis of 106 studies, overall Hedges' g = -0.23 for human-AI combinations vs. best alone}
+}
+
+@article{bastani2025guardrails,
+  author   = {Bastani, Hamsa and Bastani, Osbert and Sungu, Alp and Ge, Haosen and Kabakc{\i}, {\"O}zge and Mariman, Rei},
+  title    = {Generative {AI} without guardrails can harm learning: Evidence from high school mathematics},
+  journal  = {Proceedings of the National Academy of Sciences (PNAS)},
+  volume   = {122},
+  number   = {26},
+  year     = {2025},
+  doi      = {10.1073/pnas.2422633122},
+  keywords = {context-anchor, top-3, layer-3, deskilling},
+  note     = {Empirical anchor: -17\% on unassisted exam after practicing with unguarded base GPT}
+}
+
+@inproceedings{panickssery2024selfpreference,
+  author        = {Panickssery, Arjun and Bowman, Samuel R. and Feng, Shi},
+  title         = {{LLM} Evaluators Recognize and Favor Their Own Generations},
+  booktitle     = {Advances in Neural Information Processing Systems (NeurIPS 2024, Oral)},
+  year          = {2024},
+  eprint        = {2404.13076},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2404.13076},
+  keywords      = {context-anchor, top-6, layer-3, self-preference, open-access},
+  note          = {Empirical anchor: LLM self-preference bias motivates heterogeneous cross-model review and the monoculture veto}
+}
+
+% -----------------------------------------------------------------------------
+% SECTION 3: 2036 EPISTEMOLOGY, CALIBRATION & OVERSIGHT FOUNDATIONS
+% -----------------------------------------------------------------------------
+
+@article{elish2019moral,
+  author   = {Elish, Madeleine Clare},
+  title    = {Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction},
+  journal  = {Engaging Science, Technology, and Society},
+  volume   = {5},
+  pages    = {40--60},
+  year     = {2019},
+  doi      = {10.17351/ests2019.260},
+  keywords = {epistemology-2036, layer-3, accountability, open-access},
+  note     = {Core concept for the authority-competence paradox: humans absorbing blame without structural control}
+}
+
+@book{collins2007rethinking,
+  author    = {Collins, Harry and Evans, Robert},
+  title     = {Rethinking Expertise},
+  publisher = {University of Chicago Press},
+  year      = {2007},
+  keywords  = {epistemology-2036, layer-3, expertise},
+  note      = {Distinction between contributory expertise and interactional expertise}
+}
+
+@article{goldman2001experts,
+  author   = {Goldman, Alvin I.},
+  title    = {Experts: Which Ones Should You Trust?},
+  journal  = {Philosophy and Phenomenological Research},
+  volume   = {63},
+  number   = {1},
+  pages    = {85--110},
+  year     = {2001},
+  doi      = {10.1111/j.1933-1592.2001.tb00093.x},
+  keywords = {epistemology-2036, layer-3, epistemology},
+  note     = {Novice/2-Experts framework: five epistemic evidence sources for rational oversight when outmatched in detail}
+}
+
+@article{shumailov2024collapse,
+  author   = {Shumailov, Ilia and Shumaylov, Zakhar and Zhao, Yiren and Papernot, Nicolas and Anderson, Ross and Gal, Yarin},
+  title    = {{AI} models collapse when trained on recursively generated data},
+  journal  = {Nature},
+  volume   = {631},
+  pages    = {755--759},
+  year     = {2024},
+  doi      = {10.1038/s41586-024-07566-y},
+  keywords = {epistemology-2036, layer-3, grounding, monoculture},
+  note     = {Grounds the monoculture veto and real-world empirical anchoring}
+}
+
+@book{scott1998seeing,
+  author    = {Scott, James C.},
+  title     = {Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed},
+  publisher = {Yale University Press},
+  year      = {1998},
+  keywords  = {epistemology-2036, pull-on-failure, legibility, metis},
+  note      = {Ch. 1 (Legibility) and Ch. 9 (Metis): touchstone against brittle top-down formalization}
+}
+
+@book{power1997audit,
+  author    = {Power, Michael},
+  title     = {The Audit Society: Rituals of Verification},
+  publisher = {Oxford University Press},
+  year      = {1997},
+  keywords  = {epistemology-2036, pull-on-failure, verification},
+  note      = {Ch. 1 and 6: warning against performative verification rituals decoupled from real failure modes}
+}
+
+@inproceedings{hadfieldmenell2019incomplete,
+  author        = {Hadfield-Menell, Dylan and Hadfield, Gillian K.},
+  title         = {Incomplete Contracting and {AI} Alignment},
+  booktitle     = {Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics, and Society (AIES '19)},
+  year          = {2019},
+  doi           = {10.1145/3306618.3314250},
+  eprint        = {1804.04268},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/1804.04268},
+  keywords      = {epistemology-2036, pull-on-failure, specification, open-access},
+  note          = {Incomplete contracts and why specifications cannot be closed upfront}
+}
+
+@article{saltzer1975protection,
+  author   = {Saltzer, Jerome H. and Schroeder, Michael D.},
+  title    = {The Protection of Information in Computer Systems},
+  journal  = {Proceedings of the IEEE},
+  volume   = {63},
+  number   = {9},
+  pages    = {1278--1308},
+  year     = {1975},
+  doi      = {10.1109/PROC.1975.9939},
+  keywords = {pull-on-failure, security, capabilities},
+  note     = {Classic security design principles: least privilege, fail-safe defaults, complete mediation}
+}
+
+@article{gneiting2007scoring,
+  author   = {Gneiting, Tilmann and Raftery, Adrian E.},
+  title    = {Strictly Proper Scoring Rules, Prediction, and Estimation},
+  journal  = {Journal of the American Statistical Association},
+  volume   = {102},
+  number   = {477},
+  pages    = {359--378},
+  year     = {2007},
+  doi      = {10.1198/016214506000001437},
+  keywords = {layer-3, calibration, brier-score},
+  note     = {Mathematical foundation behind the Brier score and binary calibration logs}
+}
+
+@misc{miller2024errorbars,
+  author        = {Miller, Evan},
+  title         = {Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations},
+  year          = {2024},
+  eprint        = {2411.00640},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2411.00640},
+  keywords      = {layer-2, evaluation, statistics, open-access},
+  note          = {Full text (14 pp.); paired accuracy differences, clustered standard errors, and statistical power for LLM evals}
+}
+
+@article{kolt2026governing,
+  author   = {Kolt, Noam},
+  title    = {Governing {AI} Agents},
+  journal  = {Notre Dame Law Review},
+  volume   = {101},
+  pages    = {335},
+  year     = {2026},
+  keywords = {epistemology-2036, governance, agency-law},
+  note     = {Agency-law governance pillars for AI agents: inclusivity, visibility, and liability}
+}
+
+@article{angelopoulos2023conformal,
+  author        = {Angelopoulos, Anastasios N. and Bates, Stephen},
+  title         = {Conformal Prediction: A Gentle Introduction},
+  journal       = {Foundations and Trends in Machine Learning},
+  volume        = {16},
+  number        = {4},
+  pages         = {494--591},
+  year          = {2023},
+  eprint        = {2107.07511},
+  archiveprefix = {arXiv},
+  url           = {https://arxiv.org/abs/2107.07511},
+  keywords      = {pull-on-failure, calibration, escalation, open-access},
+  note          = {Optional Pull-on-Failure #10 (~2 h): distribution-free escalation and abstention thresholds}
+}

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-oversight-kit"
+version = "0.1.0"
+description = "Practical templates, sanitized bibliography, and runnable CI-Triad + canary + SRM tests for solo AI agent oversight."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Christoph Maurer" },
+]
+requires-python = ">=3.10"
+keywords = [
+  "ai-agents",
+  "agent-oversight",
+  "evaluation",
+  "property-based-testing",
+  "metamorphic-testing",
+  "mutation-testing",
+  "sample-ratio-mismatch",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "hypothesis>=6.90",
+]
+
+[project.urls]
+Homepage = "https://maurer-christoph.de/oversight/"
+Documentation = "https://maurer-christoph.de/oversight/"
+Repository = "https://github.com/mauruk/agent-oversight-kit"
+
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = ["-ra"]
