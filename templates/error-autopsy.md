@@ -1,14 +1,14 @@
 # Error Autopsy Log (Open & Axial Coding → Layer-1 Hardening)
 
-Do **not** waste hours reading 20 clean agent transcripts—that inflates confidence without improving accuracy (Slovic 1973; Heuer 1999). Instead, run a **strictly incident-driven weekly autopsy** on 3–5 real failures or surprises, then feed the top recurring failure mode directly back into deterministic **Layer-1 guardrails** (property tests, metamorphic checks, mutants, canaries, or sandbox policies).
+**Start by annotating traces yourself:** at least 30 before you look at an agent's suggestions, then 100+ fresh traces per review cycle (typically 2–4 weeks) and 10–20 a week in between (Husain & Shankar). Reported failures alone miss the silent ones (our inference). On top of that, run a **weekly autopsy** on 3–5 real failures or surprises (our own minimum), and feed the top recurring failure mode directly back into deterministic **Layer-1 guardrails** (property tests, metamorphic checks, mutants, canaries, or sandbox policies).
 
-> **Sources:** Shreya Shankar et al. (2024), *Who Validates the Validators?* (ACM UIST '24, `arXiv:2404.12272`, **Criteria Drift**); Hamel Husain (2024), *Your AI Product Needs Evals* (`https://hamel.dev/blog/posts/evals/`, **Open & Axial Coding**).
+> **Sources:** Shreya Shankar et al. (2024), *Who Validates the Validators?* (ACM UIST '24, `arXiv:2404.12272`, **Criteria Drift**); Hamel Husain & Shreya Shankar, *AI Evals: Everything You Need to Know* (`https://hamel.dev/blog/posts/evals-faq/`, **Open & Axial Coding**); Hamel Husain (2024), *Your AI Product Needs Evals* (`https://hamel.dev/blog/posts/evals/`).
 
 ---
 
 ## Workflow (Weekly 90-Min Slot + Monthly 30-Min Rollup)
 
-1. **Open Coding (Weekly, on real failures only):** Inspect raw artifacts (diff, stacktrace, raw input/output)—not just the agent summary. Record the **first upstream failure** (root cause), not the downstream symptom. Write plain, unfiltered descriptions first; do not force a premature taxonomy.
+1. **Open Coding (Weekly):** Inspect raw artifacts (diff, stacktrace, raw input/output)—not just the agent summary. Record the **first upstream failure** (root cause), not the downstream symptom. Write plain, unfiltered descriptions first; do not force a premature taxonomy.
 2. **Axial Coding (Monthly):** Cluster your open-coded entries into **4–6 concrete failure classes** (typical starting buckets: `Spec/Framing`, `SRM/Pipeline`, `Security/Capability`, `Goodhart/Gaming`, `Criteria-Drift`, `Oracle-Gap`). Count frequencies.
 3. **Layer-1 Hardening (Immediate):** Every week, convert at least the **#1 failure mode** into an automated deterministic test, canary, or sandbox policy so it cannot recur silently.
 
@@ -45,7 +45,7 @@ Do **not** waste hours reading 20 clean agent transcripts—that inflates confid
 | **Total incidents** | **0** | **100%** | | |
 
 ### Criteria-Drift Check (Shankar et al. 2024)
-- **What implicit quality criterion did we only discover *after* seeing real failures this month?** [...]
+- **Which quality criterion did we add or change while grading outputs this month?** [...]
 - **Which top-down checklist item turned out useless and should be deleted?** [...]
 - **External human objection logged this month** *(outside reviewer from security, product, domain, or law)*: [...]
 ```

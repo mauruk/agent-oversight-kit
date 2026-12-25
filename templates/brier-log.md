@@ -1,6 +1,6 @@
 # Brier Calibration Log (Binary Forecast Tracker)
 
-Track whether your oversight judgment is actually calibrated—not just whether you *feel* confident. Fluent agent explanations systematically drive subjective confidence upward even when accuracy stays flat (Slovic 1973; Becker et al. / METR 2025: experienced developers predicted −20% faster while measuring +19% slower).
+Track whether your oversight judgment is actually calibrated—not just whether you *feel* confident. In Slovic's 1973 experiment, more information raised confidence while average accuracy stayed flat (Heuer 1999, Ch. 5); we suspect fluent agent explanations do the same. Self-assessment can be far off: in a METR trial, developers estimated a 20% time saving but took 19% longer (Becker et al. 2025; early-2025 tools, a result METR now calls out of date).
 
 > **Sources:** Tilmann Gneiting & Adrian E. Raftery (2007), *Strictly Proper Scoring Rules, Prediction, and Estimation*, JASA 102(477), pp. 359–378 (`doi:10.1198/016214506000001437`); Layer 3 Anti-Anchoring & Track-Record discipline.
 

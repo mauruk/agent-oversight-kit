@@ -2,7 +2,7 @@
 
 Run this **before** starting any non-trivial agent run, schema migration, evaluation campaign, or external-facing automation. Write it **blind**—before asking an agent to plan or justify the approach—to prevent anchoring (Top 3 & Top 4).
 
-> **Sources:** Gary Klein (2007), *Performing a Project Premortem*, Harvard Business Review 85(9), pp. 18–19; Norm Hardy (1988), *The Confused Deputy*; Simon Willison (2025), *The Lethal Trifecta*; Layer 1 *Rollback-First* discipline.
+> **Sources:** Gary Klein (2007), *Performing a Project Premortem*, Harvard Business Review 85(9), pp. 18–19 (Klein uses the reasons to strengthen the plan; turning them into guardrails and stop criteria is our addition); Norm Hardy (1988), *The Confused Deputy*; Simon Willison (2025), *The Lethal Trifecta*; Layer 1 *Rollback-First* discipline.
 
 ---
 
@@ -58,4 +58,4 @@ Does this agent run simultaneously combine:
 
 1. Did you write the framing and stop criterion **before** reading the agent's proposal?
 2. Can the agent modify the evaluation harness, test assertions, or canary data during the same run? *(If yes, separate them first.)*
-3. If the task is commercial / externally deployed software, are framing, validation logs, and approval archived in an immutable audit trail (relevant under EU Product Liability Directive (EU) 2024/2853: Art. 9 disclosure of evidence and Art. 10(2–4) rebuttable presumptions; note Art. 2(2) exempts non-commercial FOSS and Art. 6 covers natural-person damage rather than pure B2B economic loss)?
+3. If the task is commercial / externally deployed software, are framing, validation logs, and approval archived in an immutable audit trail (relevant under EU Product Liability Directive (EU) 2024/2853: Art. 9 disclosure of evidence and Art. 10(2–5) rebuttable presumptions; note that Art. 2(2) exempts non-commercial FOSS, but not a manufacturer who integrates it into a commercial product (recital 15), that only natural persons are injured parties under Art. 5(1), and that pure economic loss is not covered (recital 24))?

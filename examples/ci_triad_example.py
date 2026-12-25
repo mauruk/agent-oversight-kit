@@ -5,11 +5,12 @@ deterministic primitives behind Layer 1.2 of the 3-Layer Agent Oversight framewo
 
 1. Paired accuracy/score comparison with paired standard errors (Miller 2024,
    arXiv:2411.00640) so shared task difficulty cancels out instead of inflating SE.
-2. Exact 1-df Pearson chi-square Sample Ratio Mismatch (SRM) check (Kohavi,
-   Tang & Xu 2020, Ch. 7) to reject corrupted runs before trusting any OEC gain.
+2. 1-df Pearson chi-square Sample Ratio Mismatch (SRM) check (Kohavi,
+   Tang & Xu 2020, Ch. 21) to reject corrupted runs before trusting any OEC gain.
 3. Strictly proper binary Brier score calculation (Gneiting & Raftery 2007) for
    Layer-3 calibration tracking.
-4. Deterministic Mini-Canary Gate (Greenblatt et al. 2024, arXiv:2312.06942)
+4. Deterministic Mini-Canary Gate (our own pattern, motivated by the limits of LLM
+   monitors in Greenblatt et al. 2024, arXiv:2312.06942)
    that runs known-corrupted honeypot datasets *before* trusting any real eval.
 
 Run directly for a CLI walkthrough:
@@ -165,12 +166,13 @@ def srm_chi_square_check(
     expected_ratio_a: float = 0.5,
     alpha: float = 0.001,
 ) -> SRMResult:
-    """Run an exact 1-df Pearson chi-square Sample Ratio Mismatch (SRM) check.
+    """Run a 1-df Pearson chi-square Sample Ratio Mismatch (SRM) check.
 
     For chi-square with 1 degree of freedom, P(chi2_1 >= x) = erfc(sqrt(x / 2)),
-    requiring no external scientific libraries. Per Kohavi et al. (2020, Ch. 7),
+    requiring no external scientific libraries. Per Kohavi et al. (2020, Ch. 21),
     a strict threshold such as alpha = 0.001 catches silent routing, caching, or
-    timeout-dropout bugs before any OEC difference is interpreted.
+    timeout-dropout bugs before any OEC difference is interpreted. The formula is
+    closed-form, but the test is asymptotic: do not rely on it for very small counts.
     """
     if isinstance(count_a, bool) or not isinstance(count_a, int) or count_a < 0:
         raise ValueError(f"count_a must be a non-negative integer, got {count_a!r}")

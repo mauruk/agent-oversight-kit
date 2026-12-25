@@ -3,11 +3,12 @@
 % and 2036 Epistemology / Calibration / Governance Foundations
 %
 % Public, sanitized BibTeX (MIT-licensed companion to agent-oversight-kit).
-% Contains verified public DOIs, arXiv identifiers, and primary URLs only.
+% DOIs and arXiv identifiers checked against Crossref and arXiv on 25 Dec 2026.
+% The notes are our own reading notes; several works were seen only in part.
 % =============================================================================
 
 % -----------------------------------------------------------------------------
-% SECTION 1: TOP-9 CORE SOURCES (19 works, ~13-15 hours targeted reading)
+% SECTION 1: TOP-9 CORE SOURCES (20 works, ~13-15 hours targeted reading)
 % -----------------------------------------------------------------------------
 
 % --- Top 1: Adversarial Security, Capabilities & Prompt-Injection Defense ---
@@ -57,7 +58,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2503.18813},
   keywords      = {top-1, layer-1, layer-2, security, capabilities, open-access},
-  note          = {CaMeL; Sections 1--4 (~90 min): dual-LLM architecture, control/data-flow separation, capability policies}
+  note          = {CaMeL; Sections 1--5, then 7 and 9.3 for the limits (~90 min): dual-LLM architecture, control/data-flow separation, capability policies}
 }
 
 % --- Top 2: Deterministic CI Verification Triad (PBT, Metamorphic, Mutation) ---
@@ -70,7 +71,7 @@
   year      = {2000},
   doi       = {10.1145/351240.351266},
   keywords  = {top-2, layer-1, layer-2, testing, property-based-testing},
-  note      = {Sections 1--3 (~30 min); invariants over random inputs and counterexample shrinking (Python: hypothesis)}
+  note      = {Sections 1--3 (~30 min); invariants over random inputs (Haskell; in Python: hypothesis)}
 }
 
 @article{chen2018metamorphic,
@@ -83,7 +84,7 @@
   year      = {2018},
   doi       = {10.1145/3143561},
   keywords  = {top-2, layer-1, layer-2, testing, metamorphic-testing},
-  note      = {Sections 1--3 (~40 min); test-oracle problem and metamorphic relations for non-deterministic systems}
+  note      = {Sections 1--3 and 4.1 (~40 min); metamorphic relations alleviate the test-oracle problem but never fully solve it}
 }
 
 @article{demillo1978hints,
@@ -111,7 +112,7 @@
   year     = {1983},
   doi      = {10.1016/0005-1098(83)90046-8},
   keywords = {top-3, layer-2, layer-3, human-factors, deskilling},
-  note     = {Full text (5 pp., ~30 min, core reading); reliable automation erodes operator skill for rare hard exceptions}
+  note     = {Full text (5 pp., ~30 min, core reading); argues, for industrial process control, that automation removes the practice operators need for rare hard exceptions}
 }
 
 @article{parasuraman2010complacency,
@@ -124,7 +125,7 @@
   year     = {2010},
   doi      = {10.1177/0018720810376055},
   keywords = {top-3, layer-2, layer-3, human-factors, automation-bias},
-  note     = {Abstract, introduction, omission/commission taxonomy, and countermeasures (~45 min)}
+  note     = {Abstract, introduction, and omission/commission taxonomy (~45 min); training and instructions alone do not prevent automation bias}
 }
 
 % --- Top 4: Forensic Judgment Protocols (ACH & Project Pre-Mortem) ---
@@ -136,7 +137,7 @@
   year      = {1999},
   url       = {https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/},
   keywords  = {top-4, layer-2, layer-3, judgment, ach, open-access},
-  note      = {Focus on Ch. 8 (Analysis of Competing Hypotheses, ACH) and Slovic (1973) confidence-vs-accuracy finding (~45 min)}
+  note      = {Focus on Ch. 8 (Analysis of Competing Hypotheses, ACH) and Ch. 5 (Slovic 1973, eight handicappers: more information raised confidence, not average accuracy) (~45 min)}
 }
 
 @article{klein2007premortem,
@@ -148,7 +149,7 @@
   pages    = {18--19},
   year     = {2007},
   keywords = {top-4, layer-2, layer-3, judgment, premortem},
-  note     = {Full text (2 pp., ~10 min, Reprint F0709A); prospective hindsight before execution}
+  note     = {Full text (2 pp., ~10 min, Reprint F0709A); imagine the project has failed, collect reasons, strengthen the plan; turning them into stop criteria is our addition}
 }
 
 % --- Top 5: Delegation Without Money (Multitask Moral Hazard & Goodhart) ---
@@ -163,7 +164,7 @@
   year     = {1991},
   doi      = {10.1093/jleo/7.special_issue.24},
   keywords = {top-5, layer-2, delegation, moral-hazard, incentives},
-  note     = {Sections 1--2 and intuition of the multitask model (~45 min); high-powered optimization on measurable metrics destroys unmeasured quality}
+  note     = {Sections 1--2 and intuition of the multitask model (~45 min); strong incentives on measurable tasks can crowd out quality that is hard to measure}
 }
 
 @misc{manheim2018goodhart,
@@ -191,7 +192,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2312.06942},
   keywords      = {top-6, layer-1, layer-2, layer-3, ai-control, open-access},
-  note          = {Sections 1--4 (~60 min): trusted/untrusted monitoring, defer-to-trusted, honeypots/canaries, audit budgets}
+  note          = {Sections 1--3 and 5.1 (~60 min): trusted and untrusted monitoring, limits}
 }
 
 @misc{terekhov2025adaptive,
@@ -202,7 +203,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2510.09462},
   keywords      = {top-6, layer-1, layer-2, layer-3, ai-control, adversarial, open-access},
-  note          = {Abstract, introduction, and main result (~25 min): corrective showing adaptive attacks subvert naive LLM monitors and Ctrl-Z resampling; motivates deterministic oracles first}
+  note          = {Abstract, introduction, and main result (~25 min): attackers who know monitor and protocol fool the tested LLM monitors, and Defer-to-Resample, as tested, backfires; putting deterministic oracles first is our inference}
 }
 
 % --- Top 7: Modern Software Experimentation (OEC, Guardrails & SRM) ---
@@ -214,7 +215,7 @@
   year      = {2020},
   doi       = {10.1017/9781108653985},
   keywords  = {top-7, layer-2, experimentation, srm, guardrails},
-  note      = {Targeted reading: Ch. 1--3 and Ch. 7 (~90 min): Twyman's Law, OEC, Guardrail Metrics, and Sample Ratio Mismatch (SRM)}
+  note      = {Targeted reading: Ch. 1--3, 7, and 21 (~90 min): Twyman's Law (Ch. 3), OEC (Ch. 7), and Sample Ratio Mismatch (SRM, Ch. 21)}
 }
 
 % --- Top 8: Bottom-Up Error Autopsy & Criteria Drift ---
@@ -229,7 +230,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2404.12272},
   keywords      = {top-8, layer-2, layer-3, evaluation, criteria-drift, open-access},
-  note          = {Sections 1, 2, and 5 (~35 min): Criteria Drift and bottom-up validator alignment}
+  note          = {Sections 1, 7.3, and 8.1 (~35 min): Criteria Drift, observed in a study with nine practitioners}
 }
 
 @online{husain2024evals,
@@ -238,7 +239,17 @@
   year     = {2024},
   url      = {https://hamel.dev/blog/posts/evals/},
   keywords = {top-8, layer-2, layer-3, evaluation, error-analysis, open-access},
-  note     = {Error Analysis section (~25 min): incident-driven Open and Axial Coding}
+  note     = {Full text (~25 min): start by reading as many traces as you can, then sample; turn failures into tests}
+}
+
+@online{husain2026evalsfaq,
+  author   = {Husain, Hamel and Shankar, Shreya},
+  title    = {{AI} Evals: Everything You Need to Know},
+  year     = {2026},
+  url      = {https://hamel.dev/blog/posts/evals-faq/},
+  urldate  = {2026-12-25},
+  keywords = {top-8, layer-2, layer-3, evaluation, error-analysis, open-access},
+  note     = {Questions on error analysis: open and axial coding, at least 30 traces to start, 100+ fresh traces per review cycle, 10--20 a week in between}
 }
 
 % --- Top 9: Rollback-First & Clear Liability Boundaries (EU-PLD 2024/2853) ---
@@ -249,11 +260,11 @@
   year     = {2024},
   url      = {http://data.europa.eu/eli/dir/2024/2853/oj},
   keywords = {top-9, layer-1, layer-2, liability, regulation, open-access},
-  note     = {Transposition deadline 9 December 2026; focus on Art. 2(2) non-commercial FOSS exemption, Art. 4(1) software/AI as product, Art. 6 natural-person damage (not pure B2B economic loss), Art. 7 post-market updates/learning, Art. 9 disclosure of evidence, and Art. 10(2--4) rebuttable presumptions}
+  note     = {Transposition deadline 9 December 2026, applies to products placed on the market or put into service after that date (Art. 2(1)); focus on Art. 2(2) non-commercial FOSS exemption (with recital 15), Art. 4(1) software as product (AI systems: recital 13), Art. 5(1) natural persons, Art. 6 recoverable damage (no pure economic loss: recital 24), Art. 7(2)(c) continued learning, Art. 9 disclosure of evidence, Art. 10(2--5) rebuttable presumptions, and Art. 11(2) updates under the manufacturer's control}
 }
 
 % -----------------------------------------------------------------------------
-% SECTION 2: EMPIRICAL CONTEXT ANCHORS (6 works)
+% SECTION 2: EMPIRICAL CONTEXT ANCHORS (7 works)
 % -----------------------------------------------------------------------------
 
 @article{budzyn2025deskilling,
@@ -266,7 +277,20 @@
   year     = {2025},
   doi      = {10.1016/S2468-1253(25)00133-5},
   keywords = {context-anchor, top-3, layer-3, deskilling},
-  note     = {Empirical anchor: -6 percentage points (-21.1\% relative) unassisted adenoma detection rate in observational before/after comparison}
+  note     = {Empirical anchor: -6 percentage points (28.4\% to 22.4\%) unassisted adenoma detection rate, three months before vs. after AI introduction, four Polish centres, observational; an erratum exists (doi:10.1016/S2468-1253(25)00294-8)}
+}
+
+@article{pedersen2026colonoscopy,
+  author   = {Pedersen, TA and Mori, Y and Botteri, E and others},
+  title    = {Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial},
+  journal  = {Endoscopy},
+  volume   = {58},
+  number   = {9},
+  pages    = {1003--1014},
+  year     = {2026},
+  doi      = {10.1055/a-2858-7084},
+  keywords = {context-anchor, top-3, layer-3, deskilling},
+  note     = {Counter-evidence: 13 endoscopists, different endpoint (polyps of at least 5 mm), measured after the AI was removed; no significant drop}
 }
 
 @misc{shen2026skill,
@@ -277,7 +301,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2601.20245},
   keywords      = {context-anchor, top-3, layer-3, deskilling, open-access},
-  note          = {Empirical anchor (RCT): -17 percentage points (~-25\% relative) on comprehension/debugging quiz; <40\% score under full delegation}
+  note          = {Empirical anchor (RCT, 52 developers): 4.15 of 27 points, about -15 percentage points, on a comprehension/debugging quiz after learning a new library with AI (arXiv v3); three usage patterns (delegation, progressive reliance, iterative AI debugging) averaged below 40\%}
 }
 
 @misc{becker2025metr,
@@ -288,7 +312,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2507.09089},
   keywords      = {context-anchor, top-3, layer-3, calibration, open-access},
-  note          = {Empirical anchor (METR RCT): +19\% slower measured completion time vs. -20\% faster self-predicted}
+  note          = {Empirical anchor (METR RCT, 16 developers): took 19\% longer with early-2025 tools while estimating a 20\% time saving; METR now calls the result out of date for current tools}
 }
 
 @article{vaccaro2024combinations,
@@ -301,7 +325,7 @@
   year     = {2024},
   doi      = {10.1038/s41562-024-02024-1},
   keywords = {context-anchor, top-3, layer-3, human-ai-interaction},
-  note     = {Empirical anchor: meta-analysis of 106 studies, overall Hedges' g = -0.23 for human-AI combinations vs. best alone}
+  note     = {Empirical anchor: meta-analysis of 106 experiments; human-AI combinations on average worse than the better of human or AI alone (Hedges' g = -0.23), better than humans alone (g = 0.64)}
 }
 
 @article{bastani2025guardrails,
@@ -325,7 +349,7 @@
   archiveprefix = {arXiv},
   url           = {https://arxiv.org/abs/2404.13076},
   keywords      = {context-anchor, top-6, layer-3, self-preference, open-access},
-  note          = {Empirical anchor: LLM self-preference bias motivates heterogeneous cross-model review and the monoculture veto}
+  note          = {Empirical anchor: LLM self-preference bias, measured on text summaries; cross-model review and the monoculture veto are our inference}
 }
 
 % -----------------------------------------------------------------------------
